@@ -1,0 +1,16 @@
+# Flutter/Dart/Pub stuff
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IntelliJ/Android Studio stuff
+.idea/
+*.iml
+
+# VS Code stuff
+.vscode/
+
+# Generated files
+*.lock
